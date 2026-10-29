@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+venv/
+env/
+.streamlit/
+chroma_db/
+*.db
+*.pkl
+.vscode/
+.DS_Store
+Thumbs.db

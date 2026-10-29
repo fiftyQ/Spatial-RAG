@@ -1,0 +1,13 @@
+# Spatial-RAG MVP — Step 1 基础依赖
+# geopandas 会附带安装 pandas、pyproj 等子依赖
+
+streamlit>=1.28.0
+geopandas>=0.14.0
+shapely>=2.0.0
+folium>=0.15.0
+streamlit-folium>=0.18.0
+chromadb>=0.4.0
+openai>=1.0.0
+python-dotenv>=1.0.0
+# Step 2: 本地 Embedding（EMBEDDING_PROVIDER=hf 时使用）
+sentence-transformers>=2.2.0
